@@ -1,0 +1,9 @@
+[mysqld]
+
+user = mysql
+port = 3306
+bind-address = 0.0.0.0
+
+datadir = /var/lib/mysql
+pid-file = /run/mysqld/mysqld.pid
+socket = /run/mysqld/mysqld.sock
